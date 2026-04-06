@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!--
+    AI Use Disclosure:
+    Tool(s): ChatGPT
+    Purpose: Helped suggest Bootstrap responsive layout improvements, mobile-first organization, and styling ideas for a reminders app.
+    Human Role: I selected which suggestions to use, edited the layout, customized the design, and checked responsiveness myself.
+    -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Reminders App - Keep track of your tasks">
+    <meta name="author" content="YOUR NAME HERE">
+    <title>REMINDERS</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="styles.css" rel="stylesheet">
+  </head>
+
+  <body class="bg-light">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Reminders</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#today">Today</a></li>
+            <li class="nav-item"><a class="nav-link" href="#upcoming">Upcoming</a></li>
+            <li class="nav-item"><a class="nav-link" href="#add-reminder">Add Reminder</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="hero text-center text-white py-5 mb-4">
+      <div class="container">
+        <h1 class="display-5 fw-bold">REMINDERS</h1>
+        <p class="lead mb-3">Keep track of your day, wherever you are.</p>
+        <a href="#add-reminder" class="btn btn-light btn-lg">Add a Reminder</a>
+      </div>
+    </header>
+
+    <main class="container mb-5">
+
+      <!-- Top Summary -->
+      <section class="row g-3 mb-4">
+        <div class="col-12 col-md-4">
+          <div class="card summary-card h-100 text-center">
+            <div class="card-body">
+              <h2 class="h6 text-muted">Today</h2>
+              <p class="display-6 fw-bold mb-0">6</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card summary-card h-100 text-center">
+            <div class="card-body">
+              <h2 class="h6 text-muted">Completed</h2>
+              <p class="display-6 fw-bold mb-0">2</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-4">
+          <div class="card summary-card h-100 text-center">
+            <div class="card-body">
+              <h2 class="h6 text-muted">Upcoming</h2>
+              <p class="display-6 fw-bold mb-0">3</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="row g-4">
+        <!-- Main reminders content -->
+        <div class="col-12 col-lg-8">
+          <section id="today" class="mb-4">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h2 class="h4 mb-3">Today’s Reminders</h2>
+
+                <div class="reminder-group mb-3">
+                  <h3 class="h6 section-label">MORNING</h3>
+                  <ul class="list-group">
+                    <li class="list-group-item">Review class schedule</li>
+                    <li class="list-group-item">Reply to email</li>
+                  </ul>
+                </div>
+
+                <div class="reminder-group mb-3">
+                  <h3 class="h6 section-label">AFTERNOON</h3>
+                  <ul class="list-group">
+                    <li class="list-group-item">Finish homework</li>
+                    <li class="list-group-item">Go to meeting</li>
+                  </ul>
+                </div>
+
+                <div class="reminder-group">
+                  <h3 class="h6 section-label">NIGHT</h3>
+                  <ul class="list-group">
+                    <li class="list-group-item">Pack backpack</li>
+                    <li class="list-group-item">Set morning alarm</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="add-reminder" class="mb-4">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h2 class="h4 mb-3">Add a New Reminder</h2>
+                <form class="row g-3">
+                  <div class="col-12 col-md-8">
+                    <label for="reminder-text" class="form-label">Reminder description</label>
+                    <input type="text" id="reminder-text" name="reminder-text" class="form-control" placeholder="Enter your reminder">
+                  </div>
+
+                  <div class="col-12 col-md-4">
+                    <label for="reminder-time" class="form-label">Time of day</label>
+                    <select id="reminder-time" name="reminder-time" class="form-select">
+                      <option selected>Choose...</option>
+                      <option>Morning</option>
+                      <option>Afternoon</option>
+                      <option>Night</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary w-100 w-md-auto">Add Reminder</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="col-12 col-lg-4">
+          <section id="upcoming" class="mb-4">
+            <div class="card shadow-sm h-100">
+              <div class="card-body">
+                <h2 class="h4 mb-3">Upcoming</h2>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item px-0">Study for quiz</li>
+                  <li class="list-group-item px-0">Doctor appointment</li>
+                  <li class="list-group-item px-0">Call home</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="d-none d-lg-block">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h2 class="h5 mb-3">Mobile App Focus</h2>
+                <p class="mb-0">
+                  This design prioritizes today’s reminders first on smaller screens so users can quickly see what matters most.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-4 bg-white shadow-sm">
+      <a href="#add-reminder" class="btn btn-primary rounded-circle add-btn" aria-label="Add a new reminder">
+        +
+      </a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
